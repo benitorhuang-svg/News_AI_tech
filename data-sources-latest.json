@@ -1,6 +1,126 @@
 [
   {
     "vendor": "Gemini",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "date": "Thu, 03 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "date": "Thu, 03 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "date": "Thu, 03 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "date": "Mon, 30 Nov 2026 17:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "date": "Mon, 30 Nov 2026 15:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "date": "Tue, 24 Nov 2026 16:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "A more tailored Google Search that’s uniquely yours",
+    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+    "date": "Mon, 23 Nov 2026 17:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "Introducing Tool Retrieval in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+    "date": "Thu, 19 Nov 2026 18:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+    "date": "Thu, 19 Nov 2026 17:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "The Gemini app is now available on lower-memory Android devices.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+    "date": "Wed, 18 Nov 2026 17:00:00 +0000"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "date": "Sat, 05 Dec 2026 09:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "date": "Fri, 04 Dec 2026 16:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "date": "Thu, 03 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "date": "Thu, 03 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "date": "Thu, 03 Dec 2026 08:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "date": "Wed, 02 Dec 2026 20:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "date": "Wed, 02 Dec 2026 20:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "date": "Wed, 02 Dec 2026 01:05:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "date": "Wed, 02 Dec 2026 08:00:00 GMT"
+  },
+  {
+    "vendor": "Gemini",
     "title": "New experts join Google’s AI &amp; Economy team",
     "url": "https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench/",
     "date": "Fri, 18 Sep 2026 14:00:00 +0000"

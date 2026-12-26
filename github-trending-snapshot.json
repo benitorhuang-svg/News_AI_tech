@@ -1,10 +1,42 @@
 [
   {
+    "repo": "firecrawl/firecrawl",
+    "label": "Firecrawl",
+    "category": "dev-tool",
+    "stars": 224118,
+    "starsWeekly": 0,
+    "language": "TypeScript",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "ai-crawler",
+      "ai-scraping",
+      "ai-search",
+      "crawler",
+      "data-extraction",
+      "html-to-markdown",
+      "llm",
+      "markdown",
+      "scraper",
+      "scraping",
+      "web-crawler",
+      "web-data",
+      "web-data-extraction",
+      "web-scraper",
+      "web-scraping",
+      "web-search",
+      "webscraping"
+    ],
+    "pushedAt": "2026-12-26T04:02:45Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
+  },
+  {
     "repo": "n8n-io/n8n",
     "label": "n8n",
     "category": "application",
-    "stars": 205542,
-    "starsWeekly": 0,
+    "stars": 215585,
+    "starsWeekly": 10043,
     "language": "TypeScript",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "topics": [
@@ -29,76 +61,43 @@
       "workflow",
       "workflow-automation"
     ],
-    "pushedAt": "2026-09-21T13:57:41Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
-  },
-  {
-    "repo": "firecrawl/firecrawl",
-    "label": "Firecrawl",
-    "category": "dev-tool",
-    "stars": 182802,
-    "starsWeekly": 0,
-    "language": "TypeScript",
-    "description": "The web data API to search, scrape, and interact at scale. 🔥",
-    "topics": [
-      "ai",
-      "ai-agents",
-      "ai-crawler",
-      "ai-scraping",
-      "ai-search",
-      "crawler",
-      "data-extraction",
-      "html-to-markdown",
-      "llm",
-      "markdown",
-      "scraper",
-      "scraping",
-      "web-crawler",
-      "web-data",
-      "web-data-extraction",
-      "web-scraper",
-      "web-scraping",
-      "web-search",
-      "webscraping"
-    ],
-    "pushedAt": "2026-09-21T13:19:07Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T08:29:54Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "ollama/ollama",
     "label": "Ollama",
     "category": "inference-engine",
-    "stars": 181363,
-    "starsWeekly": 0,
+    "stars": 191444,
+    "starsWeekly": 10081,
     "language": "Go",
-    "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
     "topics": [
       "deepseek",
       "gemma",
-      "gemma3",
       "glm",
       "go",
       "golang",
       "gpt-oss",
       "llama",
-      "llama3",
       "llm",
       "llms",
       "minimax",
       "mistral",
+      "muse",
       "ollama",
       "qwen"
     ],
-    "pushedAt": "2026-09-19T20:41:40Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T07:36:48Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "langgenius/dify",
     "label": "Dify",
     "category": "application",
-    "stars": 156724,
-    "starsWeekly": 0,
-    "language": "TypeScript",
+    "stars": 163727,
+    "starsWeekly": 7003,
+    "language": "Python",
     "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
     "topics": [
       "agent",
@@ -114,23 +113,22 @@
       "llm",
       "low-code",
       "mcp",
-      "nextjs",
       "no-code",
       "openai",
       "python",
       "skills",
       "workflow"
     ],
-    "pushedAt": "2026-09-21T13:39:41Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T08:07:56Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "open-webui/open-webui",
     "label": "Open WebUI",
     "category": "application",
-    "stars": 152700,
-    "starsWeekly": 0,
-    "language": "Python",
+    "stars": 162115,
+    "starsWeekly": 9415,
+    "language": "Svelte",
     "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
     "topics": [
       "ai",
@@ -149,41 +147,41 @@
       "ui",
       "webui"
     ],
-    "pushedAt": "2026-09-21T12:59:40Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-25T03:42:03Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "ggml-org/llama.cpp",
     "label": "llama.cpp",
     "category": "inference-engine",
-    "stars": 129049,
-    "starsWeekly": 0,
+    "stars": 140748,
+    "starsWeekly": 11699,
     "language": "C++",
     "description": "LLM inference in C/C++",
     "topics": [
       "ggml"
     ],
-    "pushedAt": "2026-09-21T12:55:53Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T09:03:03Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "deepseek-ai/DeepSeek-V3",
     "label": "DeepSeek V3",
     "category": "foundation-model",
-    "stars": 104473,
-    "starsWeekly": 0,
+    "stars": 105069,
+    "starsWeekly": 596,
     "language": "Python",
     "description": "",
     "topics": [],
     "pushedAt": "2025-08-28T03:24:37Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "vllm-project/vllm",
     "label": "vLLM",
     "category": "inference-engine",
-    "stars": 92331,
-    "starsWeekly": 0,
+    "stars": 99617,
+    "starsWeekly": 7286,
     "language": "Python",
     "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
     "topics": [
@@ -208,69 +206,38 @@
       "tpu",
       "transformer"
     ],
-    "pushedAt": "2026-09-21T13:27:41Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T08:33:13Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "lobehub/lobehub",
     "label": "LobeChat",
     "category": "application",
-    "stars": 82722,
+    "stars": 86929,
     "starsWeekly": 0,
     "language": "TypeScript",
-    "description": "🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, scheduling, and reporting on your entire AI team.",
+    "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
     "topics": [
       "agent",
       "agent-collaboration",
       "agent-harness",
-      "ai",
-      "cao",
-      "chatgpt",
-      "chief-agent-operator",
-      "claude",
-      "deepseek",
-      "fable",
-      "gemini",
-      "glm",
-      "gpt",
-      "knowledge-base",
       "loop-engineering",
       "mcp",
-      "openai",
-      "skills"
+      "personal-assistant",
+      "proactive-agent",
+      "skills",
+      "super-agent",
+      "task-management"
     ],
-    "pushedAt": "2026-09-21T13:57:28Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
-  },
-  {
-    "repo": "microsoft/autogen",
-    "label": "AutoGen",
-    "category": "agent-framework",
-    "stars": 61094,
-    "starsWeekly": 0,
-    "language": "Python",
-    "description": "A programming framework for agentic AI",
-    "topics": [
-      "agentic",
-      "agentic-agi",
-      "agents",
-      "ai",
-      "autogen",
-      "autogen-ecosystem",
-      "chatgpt",
-      "framework",
-      "llm-agent",
-      "llm-framework"
-    ],
-    "pushedAt": "2026-04-15T11:59:09Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T09:06:48Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "BerriAI/litellm",
     "label": "LiteLLM",
     "category": "dev-tool",
-    "stars": 59313,
-    "starsWeekly": 0,
+    "stars": 66132,
+    "starsWeekly": 6819,
     "language": "Python",
     "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
     "topics": [
@@ -291,15 +258,15 @@
       "rust-ai",
       "vertex-ai"
     ],
-    "pushedAt": "2026-09-21T13:45:46Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T09:07:07Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "crewAIInc/crewAI",
     "label": "CrewAI",
     "category": "agent-framework",
-    "stars": 58856,
-    "starsWeekly": 0,
+    "stars": 62262,
+    "starsWeekly": 3406,
     "language": "Python",
     "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
     "topics": [
@@ -309,15 +276,38 @@
       "aiagentframework",
       "llms"
     ],
-    "pushedAt": "2026-09-21T10:58:23Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T02:06:45Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
+  },
+  {
+    "repo": "microsoft/autogen",
+    "label": "AutoGen",
+    "category": "agent-framework",
+    "stars": 62035,
+    "starsWeekly": 941,
+    "language": "Python",
+    "description": "A programming framework for agentic AI",
+    "topics": [
+      "agentic",
+      "agentic-agi",
+      "agents",
+      "ai",
+      "autogen",
+      "autogen-ecosystem",
+      "chatgpt",
+      "framework",
+      "llm-agent",
+      "llm-framework"
+    ],
+    "pushedAt": "2026-11-12T10:19:36Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "langchain-ai/langgraph",
     "label": "LangGraph",
     "category": "agent-framework",
-    "stars": 42074,
-    "starsWeekly": 0,
+    "stars": 46821,
+    "starsWeekly": 4747,
     "language": "Python",
     "description": "Build resilient agents.",
     "topics": [
@@ -340,15 +330,15 @@
       "python",
       "rag"
     ],
-    "pushedAt": "2026-09-20T19:50:34Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T06:52:19Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "sgl-project/sglang",
     "label": "SGLang",
     "category": "inference-engine",
-    "stars": 36256,
-    "starsWeekly": 0,
+    "stars": 40218,
+    "starsWeekly": 3962,
     "language": "Python",
     "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
     "topics": [
@@ -371,26 +361,28 @@
       "vlm",
       "wan"
     ],
-    "pushedAt": "2026-09-21T13:47:45Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T09:05:36Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "langfuse/langfuse",
     "label": "Langfuse",
     "category": "dev-tool",
-    "stars": 34892,
-    "starsWeekly": 0,
+    "stars": 39067,
+    "starsWeekly": 4175,
     "language": "TypeScript",
-    "description": "🪢 Open source agent evals & observability: Trace, evaluate, and improve LLM applications with one open platform.",
+    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
     "topics": [
+      "ai-gateway",
       "analytics",
-      "autogen",
       "evaluation",
+      "gateway",
       "langchain",
       "large-language-models",
       "llama-index",
       "llm",
       "llm-evaluation",
+      "llm-gateway",
       "llm-observability",
       "llmops",
       "monitoring",
@@ -400,18 +392,17 @@
       "playground",
       "prompt-engineering",
       "prompt-management",
-      "self-hosted",
-      "ycombinator"
+      "self-hosted"
     ],
-    "pushedAt": "2026-09-21T13:58:10Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T03:26:56Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "mastra-ai/mastra",
     "label": "Mastra",
     "category": "agent-framework",
-    "stars": 28238,
-    "starsWeekly": 0,
+    "stars": 30384,
+    "starsWeekly": 2146,
     "language": "TypeScript",
     "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
     "topics": [
@@ -429,27 +420,27 @@
       "typescript",
       "workflows"
     ],
-    "pushedAt": "2026-09-21T13:58:16Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T08:21:15Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "QwenLM/Qwen3",
     "label": "Qwen 3",
     "category": "foundation-model",
-    "stars": 27649,
-    "starsWeekly": 0,
+    "stars": 27838,
+    "starsWeekly": 189,
     "language": "Python",
-    "description": "Qwen3 is the large language model series developed by Qwen team, Alibaba Cloud.",
+    "description": "Qwen3 is the large language model series developed by Qwen team, Alibaba Group.",
     "topics": [],
     "pushedAt": "2026-01-09T03:05:47Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "pydantic/pydantic-ai",
     "label": "Pydantic AI",
     "category": "dev-tool",
-    "stars": 20090,
-    "starsWeekly": 0,
+    "stars": 21950,
+    "starsWeekly": 1860,
     "language": "Python",
     "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
     "topics": [
@@ -461,15 +452,15 @@
       "pydantic",
       "python"
     ],
-    "pushedAt": "2026-09-21T12:45:18Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-26T02:50:34Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "mistralai/mistral-inference",
     "label": "Mistral",
     "category": "foundation-model",
-    "stars": 10824,
-    "starsWeekly": 0,
+    "stars": 10829,
+    "starsWeekly": 5,
     "language": "Jupyter Notebook",
     "description": "Official inference library for Mistral models",
     "topics": [
@@ -478,18 +469,18 @@
       "mistralai"
     ],
     "pushedAt": "2026-06-16T15:40:44Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   },
   {
     "repo": "meta-llama/llama-models",
     "label": "Llama (Meta)",
     "category": "foundation-model",
-    "stars": 7693,
-    "starsWeekly": 0,
+    "stars": 7748,
+    "starsWeekly": 55,
     "language": "Python",
     "description": "Utilities intended for use with Llama models.",
     "topics": [],
-    "pushedAt": "2026-02-11T16:38:31Z",
-    "collectedAt": "2026-09-21T13:58:54.369Z"
+    "pushedAt": "2026-12-25T07:00:40Z",
+    "collectedAt": "2026-12-26T09:07:57.519Z"
   }
 ]

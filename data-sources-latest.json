@@ -1,6 +1,126 @@
 [
   {
     "vendor": "Gemini",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "date": "Mon, 21 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "date": "Fri, 18 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "date": "Thu, 17 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "date": "Thu, 17 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "date": "Thu, 17 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "date": "Wed, 16 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "date": "Tue, 15 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "date": "Tue, 15 Dec 2026 17:30:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "date": "Tue, 15 Dec 2026 15:00:00 +0000"
+  },
+  {
+    "vendor": "Gemini",
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "date": "Tue, 15 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "date": "Tue, 22 Dec 2026 19:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "date": "Tue, 22 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "date": "Tue, 22 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "date": "Mon, 21 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "date": "Mon, 21 Dec 2026 06:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "date": "Mon, 21 Dec 2026 05:44:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "date": "Mon, 21 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "vendor": "ChatGPT",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "date": "Mon, 21 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "vendor": "Gemini",
     "title": "New experts join Google’s AI &amp; Economy team",
     "url": "https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench/",
     "date": "Fri, 18 Sep 2026 14:00:00 +0000"
